@@ -1,0 +1,17 @@
+/* set up colour palette and fonts using variables */
+
+:root {
+    --primary: #fffaf0;
+    --secondary: #cl440e;
+    --tertiary: #e8a317;
+    --page: #fdf3el;
+    --onpimary: #4a3426;
+    --onsecondary: #ffffff;
+    --ontertiary: #2b1b10;
+    --onpage: #4a3426;
+    --detail: #1f6f8b;
+    --detail2: #cl440e;
+
+    --body-font: 1rem 'Nunito', sans-serif;
+    --hae
+}
