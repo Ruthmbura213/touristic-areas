@@ -2,15 +2,15 @@
 
 :root {
     --primary: #fffaf0;
-    --secondary: #cl440e;
+    --secondary: #c1440e;
     --tertiary: #e8a317;
-    --page: #fdf3el;
-    --onpimary: #4a3426;
+    --page: #fdf3e1;
+    --onprimary: #4a3426;
     --onsecondary: #ffffff;
     --ontertiary: #2b1b10;
     --onpage: #4a3426;
     --detail: #1f6f8b;
-    --detail2: #cl440e;
+    --detail2: #c1440e;
 
     --body-font: 1rem 'Nunito', sans-serif;
     --header-font: lighter 3rem 'Russo One', sans-serif;
@@ -53,7 +53,7 @@ footer{
 
 main{
     background: var(--primary);
-    color: var(--onpimary);
+    color: var(--onprimary);
     max-width: 50rem;
     margin: 1rem auto;
     padding: 1rem 2rem;
@@ -114,7 +114,7 @@ html {
 /*Navigation bar that stays at the top while scrolling*/
 nav {
     background: var(--tertiary);
-    position: var(sticky);
+    position: sticky;
     top: 0;
     z-index: 10;
     display: flex;
@@ -148,7 +148,7 @@ button {
     font-weight: bold;
     background: var(--secondary);
     color: var(--onsecondary);
-    border: var(none);
+    border: none;
     border-radius: 0.5rem;
     padding: 0.5rem 1rem;
     cursor: pointer;

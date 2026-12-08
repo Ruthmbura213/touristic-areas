@@ -1,18 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
  <head>
-    <ment charset="UTF-8">
-        <ment name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>Best Places to visit in Rajasthan</title>
 
            <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
 
-            <!--our CSS file-->
-            <lint rel="styesheet" href="style .css">
+            <!-- Our CSS file -->
+            <link rel="stylesheet" href="style.css?v=2">
 
-             <!--our javascript file ("defer" waits for the page to load first)-->
+            <!-- Our JavaScript file -->
+            <script src="Script.js" defer></script>
  </head> 
  <body>
     <header id="top">
@@ -22,7 +23,7 @@
 
     <!--Navigation bar: each link jump to a place on tis page -->
     <nav>
-        <a href="#Gederuins">#Gederuins</a>
+        <a href="#gederuins">Gede Ruins</a>
         <a href="#fortjesus">fortjesus</a>
         <a href="#mamangina">mamangina</a>
         <a href="#likoniferry">likoniferry</a>
@@ -56,7 +57,7 @@
 
     <figure id="pirates">
         <img class="place" src="pirates.jpg"
-        ait="Pi RATES"
+        alt="Pirates"
         width="600" height="400">
         <figcaption>mehrangarh fort, jodhpur - Tower above the Blue city.</figcaption>
     </figure>
@@ -67,9 +68,9 @@
         width="600" height="400">
         <figcaption>Ranthambore National Park - A famous places to spot tigers.</figcaption>
     </figure>
-    <figure id="#gederuins">
-        <img class="place" src="gederuinsjpg"
-        ait="Gede Ruins"
+    <figure id="gederuins">
+        <img class="place" src="gederuins.jpg"
+        alt="Gede Ruins"
         width="600" height="400">
         <figcaption>pushkar -A holy lake surrounded by temples and ghats.</figcaption>
     </figure>
@@ -77,7 +78,7 @@
     <h2>Decorative Image</h2>
 
     <!--Empty alt because this image is only decoration-->
-    <img scr="likoniferry" alt="" width="600" height="200">
+    <img src="likoniferry.jpg" alt="" width="600" height="200">
 
     <h2 id="video">Rajasthan Tourist video</h2>
 
@@ -92,10 +93,10 @@
     <button id="top-btn" title="Back to top"hidden>⬆️ Top</button>
 
     <!--click-to-enlarge box (hidden until a picture is clicked) -->
-    <div id="lighbox" class="lightbox" hidden>
-        <button id="close-btn" title="close"✖️ close>
-            <img id="lighbox-img" scr="" alt="">
-            <p id="lighbox-caption"></p>
+    <div id="lightbox" class="lightbox" hidden>
+        <button id="close-btn" title="Close">Close</button>
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
             <button id="next-btn">Next ➡️</button>
     </div>
   </body>

@@ -1,29 +1,22 @@
-// 1.Get the part of the page we want to control
-
-const pictures = document.querySelectorAll(".place");  // all the tourist pictures
-const lightbox = document.getElementById("lightbox");  // the big picture box
-const lightboImg = document.getElementById("lightbox-img");
-const lightboxcaption = document.getElementById("lightbox-caption");
+const pictures = document.querySelectorAll(".place");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const lightboxCaption = document.getElementById("lightbox-caption");
 const nextBtn = document.getElementById("next-btn");
 const closeBtn = document.getElementById("close-btn");
-const topBtn = document.getAnimations("top-btn");
+const topBtn = document.getElementById("top-btn");
 
-// Remember which picture is showing (0 = the first one)
-let current = 0
+let current = 0;
 
-// 2. show a picture in the box
 function showPicture(index) {
     current = index;
-    lightboxImg.scr = pictures[index].scr;
-    lightboxImg.ait = picture[index].ait;
+    const picture = pictures[index];
 
-    // The  caption is  the figcaption that comes right after the picture
-    lightboxcaption.textContent = picture[index] .nextElementsibling.textContent;
-
-    lightbox.hidden = false;  // make the box visible
+    lightboxImg.src = picture.src;
+    lightboxImg.alt = picture.alt;
+    lightboxCaption.textContent = picture.nextElementSibling.textContent;
+    lightbox.hidden = false;
 }
-
-// 3. click a picture to enlarge it
 
 pictures.forEach(function (picture, index) {
     picture.addEventListener("click", function () {
@@ -31,29 +24,24 @@ pictures.forEach(function (picture, index) {
     });
 });
 
-// 4. Next button: go to the next picture, then start again at the first
+nextBtn.addEventListener("click", function () {
+    showPicture((current + 1) % pictures.length);
+});
 
-nextBtn.addEventListener("click", fuction () {
-    showPicture( (current + 1) % picture.length);
-})
-
-// 5. close button (clicking the dark background also closes it)
-
-closeBtn.addEventListener("click", fuction (){
+closeBtn.addEventListener("click", function () {
     lightbox.hidden = true;
 });
 
-lightbox.addEventListener("click", fuction (event){
-    if (event.target === lightbox){
+lightbox.addEventListener("click", function (event) {
+    if (event.target === lightbox) {
         lightbox.hidden = true;
     }
 });
 
-// 6 . Back to top button: only show it after scrolling down a bit
-window.addEventListener("scroll", function (){
-    topBtn.hidden = window.scrollY <300;
+window.addEventListener("scroll", function () {
+    topBtn.hidden = window.scrollY < 300;
 });
 
 topBtn.addEventListener("click", function () {
-    window.scrollTo({ top: 0, behavior: "smooth"});
+    window.scrollTo({ top: 0, behavior: "smooth" });
 });
